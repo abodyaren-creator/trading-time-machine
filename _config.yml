@@ -1,0 +1,11 @@
+title: Trading Simulator 3R
+description: تدرّب على التداول الحقيقي بدون مخاطرة — أسهم، عملات رقمية، فوركس
+theme: jekyll-theme-cayman
+
+# Hide the GitHub Pages "View on GitHub" button on hosted pages.
+show_downloads: false
+
+# Suppress raw .md files from appearing in the site index.
+exclude:
+  - README.md
+  - LICENSE
